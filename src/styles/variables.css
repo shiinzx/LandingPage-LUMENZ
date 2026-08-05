@@ -1,0 +1,15 @@
+:root {
+  --p1: #fff0f5;
+  --p2: #ffe4ec;
+  --p3: #ffc9d8;
+  --p4: #ff9eb8;
+  --p5: #ff6b94;
+  --p6: #ff3d73;
+  --cr: #fef9f6;
+  --ro: #f8e1e7;
+  --gd: #d4a574;
+  --tx: #5a3a44;
+  --tl: #8b6b75;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Quicksand', sans-serif;
+}
